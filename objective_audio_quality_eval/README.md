@@ -15,29 +15,11 @@ Make sure you have the required dependencies:
 pip install torch torchaudio
 ```
 
-## Quick Start
-
-### Single File Evaluation
-
-```python
-from objective_audio_quality_eval.squim_evaluator import SquimEvaluator
-from objective_audio_quality_eval.quality_reporter import QualityReporter
-
-# Initialize evaluator
-evaluator = SquimEvaluator(use_subjective=False)
-
-# Evaluate single file
-metrics = evaluator.evaluate_audio("path/to/audio.wav")
-
-# Print results
-QualityReporter.print_metrics(metrics, "audio.wav")
-```
-
 
 ## Metrics Explained
 
-- **STOI (Short-Time Objective Intelligibility)**: Measures speech intelligibility (0-1, higher is better)
-- **PESQ (Wideband Perceptual Evaluation)**: Measures perceptual speech quality (-0.5 to 4.5, higher is better)
+- **STOI (Short-Time Objective Intelligibility)**: Measures speech intelligibility 
+- **PESQ (Wideband Perceptual Evaluation)**: Measures perceptual speech quality
 - **SI-SDR (Scale-Invariant Signal-to-Distortion Ratio)**: Measures signal distortion (higher is better)
 
 ## Usage Examples
