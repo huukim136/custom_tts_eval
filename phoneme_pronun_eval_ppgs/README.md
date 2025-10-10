@@ -21,7 +21,7 @@ Run:
 pip install ppgs
 
 # Install other dependencies
-pip install torch numpy librosa soundfile g2p-en nltk
+pip install torch numpy librosa soundfile g2p-en nltk editdistance
 ```
 
 ### 2. Verify Installation
