@@ -11,7 +11,7 @@ This report highlights key challenges observed in EmergentTTS Eval and proposes 
   - Evaluations are inherently subjective
   - The 1–3 scoring scale lacks granularity for subtle quality differences
 
-### Limitted ground-truth validation
+### Limited ground-truth validation
 - Win rate requires baseline audio comparison
   - Require pre-existing baseline 
   - No absolute quality metrics, only relative comparisons
@@ -21,7 +21,7 @@ This report highlights key challenges observed in EmergentTTS Eval and proposes 
 - Heavy text normalization may mask pronunciation errors
 
 ### MOS score limitation
-- MOSNet may not be always correct 
+- MOSNet may not always be correct 
 - Single wav2vec may not capture all quality dimensions
 - MOSNet may not generalize to all TTS samples
 
@@ -33,14 +33,14 @@ This report highlights key challenges observed in EmergentTTS Eval and proposes 
   - Accent consistency
 
 ### No perceptual evaluation
-- There's MOSNet but its a neural network, not always faithful 
+- There's MOSNet but it's a neural network, not always faithful 
 - No AB testing or human preference-based comparison is conducted
 
 ### No prosody test
 
-### No Speaker sililarity test
+### No Speaker similarity test
 
-## Proposed Complimentary Approaches
+## Proposed Complementary Approaches
 
 The following methods are designed to augment, not replace, EmergentTTS Eval, aiming to add more depth and robustness to its evaluation results.
 
@@ -59,11 +59,11 @@ The following methods are designed to augment, not replace, EmergentTTS Eval, ai
   - Check if durations at commas are long enough
 - Speaking rate test
 
-### Ojective audio quality test
+### Objective audio quality test
 - Use well-established audio quality metrics such as torchaudio.SQUIM, UTMOS v2, and NISQA for more robust assessment
 
 ### Text normalization test
-- Stress test with emails, URLs, phone numbers, adresses, etc 
+- Stress tests with emails, URLs, phone numbers, addresses, etc 
 
 ### Subjective tests
 - Crowdsource human judgments to complement model-based evaluations
@@ -74,7 +74,7 @@ The following methods are designed to augment, not replace, EmergentTTS Eval, ai
 
 
 ## Implementation
-Proof-of-concept implementations of a few evaulation tests are done in this repository. 
+Proof-of-concept implementations of a few evaluation tests are done in this repository. 
 - ***objective_audio_quality_eval/***: Objective evaluation using torchaudio squim
 - ***phoneme_pronun_eval_ppgs/***: Phoneme Error Rate Evaluation
 - ***question_prosody_eval_questions/***: Pitch analysis for questioning sentences (yes-no, wh, tag)
@@ -90,17 +90,17 @@ Test the system
 cd objective_audio_quality_eval
 python test_squim_system.py
 ```
-Read the README file inside of the folder for more details.
+Read the README file inside the folder for more details.
 
 ### phoneme_pronun_eval_ppgs/
 A phoneme-level pronunciation assessment system using PPGs (Phonetic Posteriorgrams) for extracting phonemes from synthesized speech audio.
 
-Test with single file
+Test with a single file
 ```
 python test_ppgs_system.py --audio audio.wav --text "Hello world"
 ```
 
-Read the README file inside of the folder for more details.
+Read the README file inside the folder for more details.
 
 ### question_prosody_eval_questions/
 This guide shows how to create comprehensive visualizations of pitch analysis for question prosody evaluation. 
@@ -116,4 +116,4 @@ Here is one example of the visualization
 
 ![visualization example](question_prosody_eval_questions/tag_demo_pitch_analysis_sample.png)
 
-Read the README file inside of the folder for more details.
+Read the README file inside the folder for more details.
