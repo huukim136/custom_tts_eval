@@ -151,7 +151,6 @@ def main():
         print("✓ Evaluator initialized successfully")
     except Exception as e:
         print(f"✗ Failed to initialize evaluator: {e}")
-        print("\nPlease run install_ppgs.py first to set up dependencies")
         return 1
     
     # Run basic tests
