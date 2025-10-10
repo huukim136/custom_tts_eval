@@ -12,7 +12,7 @@ This module provides objective audio quality assessment using SQUIM (Speech Qual
 Make sure you have the required dependencies:
 
 ```bash
-pip install torch torchaudio
+pip install torch torchaudio soundfile
 ```
 
 
